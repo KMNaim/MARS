@@ -1,6 +1,6 @@
 # MARS tools
 
-Browser extensions I built to speed up work in the MARS portal. Each one is a Chrome extension in a zip file. They also work in Edge and other Chromium browsers.
+Browser extensions is built to speed up work in the MARS portal. Each one is a Chrome extension in a zip file. They also work in Edge and other Chromium browsers.
 
 These are personal tools. They are not made or endorsed by the company that runs MARS, and I take no responsibility for mistakes made while using them. Check the result on screen before you move on, and make sure your employer allows browser extensions before you install anything.
 
